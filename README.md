@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/vedant4634/leetcode_questions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/vedant4634/leetcode_questions/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/vedant4634/leetcode_questions/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/vedant4634/leetcode_questions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/vedant4634/leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/vedant4634/leetcode_questions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0561-array-partition](https://github.com/vedant4634/leetcode_questions/tree/master/0561-array-partition) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/vedant4634/leetcode_questions/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/vedant4634/leetcode_questions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/vedant4634/leetcode_questions/tree/master/0125-valid-palindrome) |
+| [0283-move-zeroes](https://github.com/vedant4634/leetcode_questions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/vedant4634/leetcode_questions/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/vedant4634/leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/vedant4634/leetcode_questions/tree/master/0392-is-subsequence) |
