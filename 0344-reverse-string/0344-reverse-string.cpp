@@ -1,14 +1,15 @@
 class Solution {
 public:
     void reverseString(vector<char>& s) {
-        int low=0;
-        int high=s.size()-1;
-        while(low<=high){
-            swap(s[low],s[high]);
-            low++;
-            high--;
+        int left =0;
+        int n=s.size();
+        int right=n-1;
+        while(left<right){
+            swap(s[left],s[right]);
+            left++;
+            right--;
         }
-        for(int i=0;i<s.size();i++){
+        for(int i=0;i<n;i++){
             cout<<s[i];
         }
     }
